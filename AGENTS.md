@@ -13,7 +13,8 @@ Dies ist die öffentliche, statische Website der klar. App-Familie. `dist/index.
 
 ## Gestaltung und Inhalt
 
-- Die Farben der Hauptseite an `klar-finance/mobile/src/theme.ts` ausrichten. Die ursprüngliche Designvariante erhalten, bis eine bewusste Entscheidung über ihren Verbleib getroffen wird.
+- Die Hauptseite verwendet Farben und Formen aus `klar-apps/klar-design`, derzeit Tag `v0.1.0`. `dist/klar-design/app.css` und `dist/klar-design/alternativ.css` sind unveränderte Kopien der erzeugten CSS-Dateien aus diesem Tag. Für ein Update nur Dateien aus einem neuen Tag kopieren; die Kopien nie von Hand ändern. `dist/layout.css` verwendet die Variablen für die Hauptseite.
+- `dist/design-original/index.html` ist ein eigenständiges Archiv des ersten Entwurfs mit eigenem `<style>`. Es lädt weder `dist/layout.css` noch `dist/klar-design/alternativ.css`. `dist/themes/original.css` bewahrt dessen Originaltöne als Referenz, bis sie in `klar-design` abgebildet sind. Die Archivseite und diese Referenz erhalten.
 - Texte auf Deutsch für die Schweiz schreiben. „Deine Einkäufe“ ist der übergreifende Begriff; Kassenbons sind ein mögliches Detail darunter.
 - Die Website bleibt ohne Build-Schritt als statisches HTML/CSS nutzbar. Änderungen sollen auf kleinen und grossen Bildschirmen lesbar sein.
 
